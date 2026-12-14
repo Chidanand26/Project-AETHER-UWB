@@ -1,6 +1,6 @@
 # Project AETHER-ML: Machine Learning for Cooperative UWB Multi-UAV Navigation
 
-**Authors:** Chidanand Karennavar, Dr. Rakesh P. Tapaskar  
+**Authors:** Chidanand Karennavar
 **Department of Automation and Robotics, KLE Technological University, Hubballi**
 
 This repository adds an end-to-end **Multi-Stage Machine Learning Pipeline** on top of **Project AETHER** (Dual-UAV PX4 + Gazebo Harmonic + ROS 2 UWB Cooperative Localization):
